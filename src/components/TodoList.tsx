@@ -41,7 +41,7 @@
         boxShadow: "0 4px 10px rgba(0,0,0,0.1)",
         fontFamily: "Arial",
       }}>
-      <h2 style={{ color: "green" }}>Todo List</h2>
+      <h3 style={{ color: "green" }}>Todo List</h3>
 
       <input
         type="text"
